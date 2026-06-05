@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: student-todo-notes-app
+    env: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 22.19.0 # Ensures Render uses the correct Node version supporting Next.js
